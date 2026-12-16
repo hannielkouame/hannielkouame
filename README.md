@@ -16,9 +16,10 @@ My NSERC research on **Malliavin calculus and SPDEs with Lévy noise** led to a 
 
 | Project | What it does | Highlights |
 |---|---|---|
-| **[Counterparty Credit Risk & XVA Engine](https://github.com/hanniiiiiie/cva-engine)** · [▶ live app](https://hanniel-cva-engine.streamlit.app) | Hull-White exposure engine (C++) for a netted swap portfolio: CVA, DVA, FVA, KVA, collateral, wrong-way risk, SA-CCR | Exposure validated against Jamshidian swaption prices (< 0.35%); CVA Greeks and an 8-instrument hedge removing 90–99% of single-factor risk |
-| **[Malliavin Greeks for Jump Models](https://github.com/hanniiiiiie/malliavin-greeks)** | Monte Carlo Greeks for digital options under Merton jump-diffusion: bump vs Malliavin weights; C++ engine; S&P 500 calibration; neural pricer | 78× fewer paths for 1% Delta accuracy; proof that the weights stay valid with jumps; calibrated to 743 SPX options |
-| **[Stress-Test Output Checker](https://github.com/hanniiiiiie/stress-test-output-checker)** | Layered checker for credit stress-test outputs (EL, CET1, commentary): independent recalculation, reconciliation, anomaly detection, LLM reviewer | Catches 100% of 750 planted errors; shows no single layer is enough |
+| **[Counterparty Credit Risk & XVA Engine](https://github.com/hannielkouame/cva-engine)** · [▶ live app](https://hanniel-cva-engine.streamlit.app) | Hull-White exposure engine (C++) for a netted swap portfolio: CVA, DVA, FVA, KVA, collateral, wrong-way risk, SA-CCR | Exposure validated against Jamshidian swaption prices (< 0.35%); CVA Greeks and an 8-instrument hedge removing 90–99% of single-factor risk |
+| **[Malliavin Greeks for Jump Models](https://github.com/hannielkouame/malliavin-greeks)** | Monte Carlo Greeks for digital options under Merton jump-diffusion: bump vs Malliavin weights; C++ engine; S&P 500 calibration; neural pricer | 78× fewer paths for 1% Delta accuracy; proof that the weights stay valid with jumps; calibrated to 743 SPX options |
+| **[Segregated Fund Guarantee Validation](https://github.com/hannielkouame/segfund-validation)** | Independent validation of a Monte Carlo GMMB/GMDB model: closed-form benchmark, convergence, Greeks, stress tests, RSLN2 regime-switching challenger, Excel/VBA reconciliation | Matches the benchmark within 1.2 standard errors; challenger shows tail risk 2.5× higher (CTE95), leading to a High-rated finding |
+| **[Stress-Test Output Checker](https://github.com/hannielkouame/stress-test-output-checker)** | Layered checker for credit stress-test outputs (EL, CET1, commentary): independent recalculation, reconciliation, anomaly detection, LLM reviewer | Catches 100% of 750 planted errors; shows no single layer is enough |
 
 ### Tools
 
